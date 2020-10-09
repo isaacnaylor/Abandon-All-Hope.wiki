@@ -1,4 +1,4 @@
-You will need to have a version of Minecraft the will run plugins. This plugin was designed to run on Spigot. You can learn how to install spigot here: [https://www.spigotmc.org/wiki/spigot-installation/](Install Spigot)
+You will need to have a version of Minecraft the will run plugins. This plugin was designed to run on Spigot. You can learn how to install spigot here: [Install Spigot](https://www.spigotmc.org/wiki/spigot-installation/)
 
 ***
 
